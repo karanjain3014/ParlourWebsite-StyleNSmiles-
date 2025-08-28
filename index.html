@@ -1,0 +1,473 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Style N Smiles - Where Style Meets Beauty</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;500;600;700&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <!-- Loading Screen -->
+    <div class="loading-screen" id="loadingScreen">
+        <div class="logo-container">
+            <img src="images/WhatsApp Image 2025-08-23 at 23.42.36_df15801c.jpg" alt="Style N Smiles Beauty Salon Logo" class="loading-logo" id="loadingLogo">
+        </div>
+    </div>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <nav class="nav-container">
+            <div class="logo">
+                <img src="images/WhatsApp Image 2025-08-23 at 23.42.36_df15801c.jpg" alt="Style N Smiles Beauty Salon" class="nav-logo">
+                <span class="logo-text">Style N Smiles</span>
+            </div>
+            <ul class="nav-menu" id="navMenu">
+                <li><a href="#home" class="nav-link">Home</a></li>
+                <li><a href="#about" class="nav-link">About</a></li>
+                <li><a href="#masterpiece" class="nav-link">Masterpieces</a></li>
+                <li><a href="#contact" class="nav-link">Contact</a></li>
+            </ul>
+            <div class="hamburger" id="hamburger">
+                <span></span>
+                <span></span>
+                <span></span>
+            </div>
+        </nav>
+    </header>
+
+    <!-- Main Content -->
+    <main class="main-content" id="mainContent">
+        <!-- Hero Section -->
+        <section class="hero" id="home">
+            <div class="particles" id="particles"></div>
+            <div class="hero-container">
+                <div class="hero-content">
+                    <div class="hero-text">
+                        <h1 class="hero-title">Where Style Meets Beauty</h1>
+                        <p class="hero-subtitle">Experience the art of transformation in the most stylish way</p>
+                        <div class="hero-buttons">
+                            <button class="btn-primary" onclick="scrollToSection('masterpiece')">View Our Work</button>
+                        </div>
+                    </div>
+                    <div class="hero-image">
+                        <div class="image-frame">
+                            <img src="images/fheropageimage-parlour website.jpg" alt="Professional Makeup Artist at Work" class="owner-photo">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Book Appointment Section -->
+        <section class="book-appointment-section">
+            <div class="container">
+                <div class="appointment-content">
+                    <div class="appointment-text">
+                        <h2 class="appointment-title">Ready to Transform Your Look?</h2>
+                        <p class="appointment-subtitle">Book your appointment today and experience the magic of Style N Smiles</p>
+                    </div>
+                    <div class="slide-button-container enhanced">
+                        <div class="slide-button enhanced" id="slideButton">
+                            <div class="slide-button-track">
+                                <div class="slide-button-thumb enhanced" id="slideThumb">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M7.41 8.59L12 13.17l4.59-4.58L18 10l-6 6-6-6 1.41-1.41z"/>
+                                    </svg>
+                                </div>
+                                <span class="slide-button-text">Slide to Book Appointment</span>
+                            </div>
+                        </div>
+                        <p class="slide-instruction">Slide left to book your appointment</p>
+                        <div class="appointment-features">
+                            <div class="feature-item">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                <span>Instant Booking</span>
+                            </div>
+                            <div class="feature-item">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                <span>WhatsApp Connect</span>
+                            </div>
+                            <div class="feature-item">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M9 16.17L4.83 12l-1.42 1.41L9 19 21 7l-1.41-1.41z"/>
+                                </svg>
+                                <span>Professional Service</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- About Section -->
+        <section class="about" id="about">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">About Style N Smiles</h2>
+                    <div class="title-divider"></div>
+                </div>
+                <div class="about-content">
+                    <div class="about-text">
+                        <h3 class="about-subtitle">Welcome to Style N Smiles – Where Beauty Meets Perfection</h3>
+                        <p class="about-description">
+                            Founded in July 2021, Style N Smiles is your trusted destination for professional beauty and wellness services tailored to highlight your natural elegance.
+                        </p>
+                        <div class="specializations">
+                            <h4 class="specializations-title">We specialize in:</h4>
+                            <ul class="specializations-list">
+                                <li><span class="specialization-icon">✨</span> <strong>Bridal Makeup</strong> – flawless, timeless looks crafted for your special day</li>
+                                <li><span class="specialization-icon">✨</span> <strong>Advanced Hair Treatments</strong> – including permanent straightening and styling solutions</li>
+                                <li><span class="specialization-icon">✨</span> <strong>Skincare & Facials</strong> – rejuvenating treatments to nourish and revitalize your skin</li>
+                                <li><span class="specialization-icon">✨</span> <strong>Hairstyling & Grooming</strong> – trendy, personalized styles to suit every occasion</li>
+                                <li><span class="specialization-icon">✨</span> <strong>Spa & Relaxation Services</strong> – soothing therapies designed to refresh your body and mind</li>
+                            </ul>
+                        </div>
+                        <div class="pride-points">
+                            <h4 class="pride-title">At Style N Smiles, we pride ourselves on:</h4>
+                            <ul class="pride-list">
+                                <li>A luxurious, hygienic, and calming atmosphere</li>
+                                <li>Personalized consultations to match your unique style</li>
+                                <li>An expert team dedicated to making you look and feel your absolute best</li>
+                            </ul>
+                        </div>
+                        <p class="about-description">
+                            Whether you're preparing for your big day or simply treating yourself to self-care, we are here to ensure every visit leaves you more confident, radiant, and beautiful.
+                        </p>
+                        <div class="about-stats">
+                            <div class="stat-item">
+                                <span class="stat-number">3+</span>
+                                <span class="stat-label">Years Experience</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">500+</span>
+                                <span class="stat-label">Happy Clients</span>
+                            </div>
+                            <div class="stat-item">
+                                <span class="stat-number">100%</span>
+                                <span class="stat-label">Satisfaction</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Masterpiece Section -->
+        <section class="masterpiece" id="masterpiece">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Our Masterpieces</h2>
+                    <div class="title-divider"></div>
+                </div>
+                <div class="masterpiece-grid" id="masterpieceGrid">
+                    <div class="masterpiece-item">
+                        <img src="images/MasterPiece6.jpg" alt="Bridal Masterpiece 1" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Royal Bridal Elegance</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item">
+                        <img src="images/MasterPiece5.jpg" alt="Bridal Masterpiece 2" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Traditional Beauty</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item">
+                        <img src="images/MasterPiece4.jpg" alt="Bridal Masterpiece 3" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Glamour Bride</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item">
+                        <img src="images/MasterPiece3.jpg" alt="Bridal Masterpiece 4" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Elegant Transformation</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item">
+                        <img src="images/MasterPiece (2).jpg" alt="Bridal Masterpiece 5" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Classic Bridal</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item hidden-masterpiece">
+                        <img src="images/IMG-20250816-WA0105.jpg" alt="Bridal Masterpiece 6" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Modern Bride</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item hidden-masterpiece">
+                        <img src="images/IMG-20250816-WA0097.jpg" alt="Bridal Masterpiece 7" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Timeless Beauty</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item hidden-masterpiece">
+                        <img src="images/IMG-20250816-WA0102.jpg" alt="Bridal Masterpiece 8" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Royal Makeup</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item hidden-masterpiece">
+                        <img src="images/IMG-20250816-WA0082.jpg" alt="Bridal Masterpiece 9" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Elegant Styling</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item hidden-masterpiece">
+                        <img src="images/IMG-20250816-WA0084.jpg" alt="Bridal Masterpiece 10" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Bridal Perfection</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item hidden-masterpiece">
+                        <img src="images/IMG-20250816-WA0080.jpg" alt="Bridal Masterpiece 11" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Traditional Glamour</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item hidden-masterpiece">
+                        <img src="images/IMG-20250816-WA0075.jpg" alt="Bridal Masterpiece 12" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Modern Elegance</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item hidden-masterpiece">
+                        <img src="images/IMG-20250816-WA0074.jpg" alt="Bridal Masterpiece 13" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Classic Beauty</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item hidden-masterpiece">
+                        <img src="images/IMG-20250816-WA0069.jpg" alt="Bridal Masterpiece 14" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Bridal Radiance</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item hidden-masterpiece">
+                        <img src="images/IMG-20250816-WA0060.jpg" alt="Bridal Masterpiece 15" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Elegant Bride</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item hidden-masterpiece">
+                        <img src="images/IMG-20250816-WA0053.jpg" alt="Bridal Masterpiece 16" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Royal Transformation</span>
+                        </div>
+                    </div>
+                    <div class="masterpiece-item hidden-masterpiece">
+                        <img src="images/IMG-20250816-WA0037.jpg" alt="Bridal Masterpiece 17" class="masterpiece-image">
+                        <div class="masterpiece-overlay">
+                            <span class="masterpiece-title">Timeless Elegance</span>
+                        </div>
+                    </div>
+                </div>
+                <div class="masterpiece-actions">
+                    <button class="btn-primary" onclick="openGalleryModal()">View All Masterpieces</button>
+                </div>
+            </div>
+        </section>
+
+
+
+        <!-- Contact Section -->
+        <section class="contact" id="contact">
+            <div class="container">
+                <div class="section-header">
+                    <h2 class="section-title">Get in Touch</h2>
+                    <div class="title-divider"></div>
+                </div>
+                <div class="contact-content">
+                    <div class="contact-info">
+                        <div class="contact-item">
+                            <h3 class="contact-title">Visit Our Studio</h3>
+                            <p class="contact-text">Chetak Marg, in front of Emerald Garden, Jagannath Nagar, Sector 8, Sector 6, Pratap Nagar, Jaipur, Rajasthan 302033</p>
+                            <div class="gallery-actions">
+                                <a href="https://maps.app.goo.gl/4okWvwJL1qZdk9ak6" target="_blank" class="btn-secondary">Get Directions</a>
+                            </div>
+                            <div class="instagram-link" style="margin-top: 15px;">
+                                <a href="https://www.instagram.com/style_n_smile087" target="_blank" style="display: inline-flex; align-items: center; gap: 8px; color: #e4405f; text-decoration: none; font-weight: 500;">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                                    </svg>
+
+                                </a>
+                                <p style="color: #e4405f; font-size: 0.8rem; margin: 8px 0 0 0; text-align: center; font-weight: 500;">@style_n_smile087</p>
+                            </div>
+                        </div>
+                        <div class="contact-item">
+                            <h3 class="contact-title">Call Us</h3>
+                            <p class="contact-text">
+                                <a href="tel:9351699923" style="color: var(--primary-gold); text-decoration: none; font-weight: 500; display: inline-flex; align-items: center; gap: 8px;">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                                    </svg>
+                                    9351699923
+                                </a>
+                            </p>
+                        </div>
+                        <div class="contact-item">
+                            <h3 class="contact-title">Email Us</h3>
+                            <p class="contact-text">
+                                <a href="mailto:jainmamta386@gmail.com" style="color: var(--primary-gold); text-decoration: none; font-weight: 500; display: inline-flex; align-items: center; gap: 8px;">
+                                    <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                                    </svg>
+                                    jainmamta386@gmail.com
+                                </a>
+                            </p>
+                        </div>
+                        <div class="contact-item">
+                            <h3 class="contact-title">WhatsApp Us</h3>
+                            <p class="contact-text">
+                                <a href="https://wa.me/919351699923" target="_blank" style="color: var(--primary-gold); text-decoration: none; font-weight: 500; display: inline-flex; align-items: center; gap: 8px;">
+                                    <svg width="24" height="24" viewBox="0 0 24 24" fill="currentColor">
+                                        <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+                                    </svg>
+                                </a>
+                            </p>
+                        </div>
+
+                    </div>
+                    <div class="contact-form">
+                        <form id="contactForm">
+                            <div class="form-group">
+                                <input type="text" id="name" name="name" placeholder="Your Name" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="email" id="email" name="email" placeholder="Your Email" required>
+                            </div>
+                            <div class="form-group">
+                                <input type="tel" id="phone" name="phone" placeholder="Your Phone Number" required>
+                            </div>
+                            <div class="form-group">
+                                <select id="service" name="service" required>
+                                    <option value="">Select Service</option>
+                                    <option value="bridal">Bridal Makeup</option>
+                                    <option value="hair">Hair Styling</option>
+                                    <option value="facial">Facial Treatments</option>
+                                    <option value="nails">Nail Art</option>
+                                    <option value="body">Body Treatments</option>
+                                    <option value="event">Event Styling</option>
+                                </select>
+                            </div>
+                            <div class="form-group">
+                                <textarea id="message" name="message" placeholder="Your Message" rows="5"></textarea>
+                            </div>
+                            <button type="submit" class="btn-primary">Send Message</button>
+                        </form>
+                    </div>
+                </div>
+                
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <div class="footer-logo">
+                        <img src="images/WhatsApp Image 2025-08-23 at 23.42.36_df15801c.jpg" alt="Style N Smiles Beauty Salon" class="footer-logo-img">
+                        <span class="footer-logo-text">Style N Smiles</span>
+                    </div>
+                    <p class="footer-description">Where style meets beauty. Experience the art of transformation in the most stylish way.</p>
+                </div>
+                <div class="footer-section">
+                    <h3 class="footer-title">Quick Links</h3>
+                    <ul class="footer-links">
+                        <li><a href="#home">Home</a></li>
+                        <li><a href="#about">About</a></li>
+                        <li><a href="#masterpiece">Masterpieces</a></li>
+                        <li><a href="#contact">Contact</a></li>
+                    </ul>
+                </div>
+
+                <div class="footer-section">
+                    <h3 class="footer-title">Follow Us</h3>
+                    <div class="social-links">
+                        <a href="https://www.instagram.com/style_n_smile087" target="_blank" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="#e4405f">
+                                <path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0-2.163c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/>
+                            </svg>
+                        </a>
+                        <a href="https://wa.me/919351699923" target="_blank" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="#25D366">
+                                <path d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893A11.821 11.821 0 0020.885 3.488"/>
+                            </svg>
+                        </a>
+                        <a href="https://maps.app.goo.gl/4okWvwJL1qZdk9ak6" target="_blank" class="social-link">
+                            <svg width="20" height="20" viewBox="0 0 24 24" fill="#4285F4">
+                                <path d="M12 2C8.13 2 5 5.13 5 9c0 5.25 7 13 7 13s7-7.75 7-13c0-3.87-3.13-7-7-7zm0 9.5c-1.38 0-2.5-1.12-2.5-2.5s1.12-2.5 2.5-2.5 2.5 1.12 2.5 2.5-1.12 2.5-2.5 2.5z"/>
+                            </svg>
+                        </a>
+                    </div>
+                    <div class="contact-quick">
+                        <p>
+                            <a href="tel:9351699923" style="color: #adb5bd; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M6.62 10.79c1.44 2.83 3.76 5.14 6.59 6.59l2.2-2.2c.27-.27.67-.36 1.02-.24 1.12.37 2.33.57 3.57.57.55 0 1 .45 1 1V20c0 .55-.45 1-1 1-9.39 0-17-7.61-17-17 0-.55.45-1 1-1h3.5c.55 0 1 .45 1 1 0 1.25.2 2.45.57 3.57.11.35.03.74-.25 1.02l-2.2 2.2z"/>
+                                </svg>
+                                9351699923
+                            </a>
+                        </p>
+                        <p>
+                            <a href="mailto:jainmamta386@gmail.com" style="color: #adb5bd; text-decoration: none; display: inline-flex; align-items: center; gap: 6px;">
+                                <svg width="16" height="16" viewBox="0 0 24 24" fill="currentColor">
+                                    <path d="M20 4H4c-1.1 0-1.99.9-1.99 2L2 18c0 1.1.9 2 2 2h16c1.1 0 2-.9 2-2V6c0-1.1-.9-2-2-2zm0 4l-8 5-8-5V6l8 5 8-5v2z"/>
+                                </svg>
+                                jainmamta386@gmail.com
+                            </a>
+                        </p>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Style N Smiles. All rights reserved. | Privacy Policy | Terms & Conditions</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Masterpiece Modal -->
+    <div class="gallery-modal" id="galleryModal">
+        <div class="modal-content">
+            <div class="modal-header">
+                <h2 class="modal-title">Our Masterpieces</h2>
+                <button class="modal-close" onclick="closeGalleryModal()">&times;</button>
+            </div>
+            <div class="modal-gallery-grid">
+                <img src="images/MasterPiece6.jpg" alt="Bridal Masterpiece 1" class="modal-gallery-image">
+                <img src="images/MasterPiece5.jpg" alt="Bridal Masterpiece 2" class="modal-gallery-image">
+                <img src="images/MasterPiece4.jpg" alt="Bridal Masterpiece 3" class="modal-gallery-image">
+                <img src="images/MasterPiece3.jpg" alt="Bridal Masterpiece 4" class="modal-gallery-image">
+                <img src="images/MasterPiece (2).jpg" alt="Bridal Masterpiece 5" class="modal-gallery-image">
+                <img src="images/IMG-20250816-WA0105.jpg" alt="Bridal Masterpiece 6" class="modal-gallery-image">
+                <img src="images/IMG-20250816-WA0097.jpg" alt="Bridal Masterpiece 7" class="modal-gallery-image">
+                <img src="images/IMG-20250816-WA0102.jpg" alt="Bridal Masterpiece 8" class="modal-gallery-image">
+                <img src="images/IMG-20250816-WA0082.jpg" alt="Bridal Masterpiece 9" class="modal-gallery-image">
+                <img src="images/IMG-20250816-WA0084.jpg" alt="Bridal Masterpiece 10" class="modal-gallery-image">
+                <img src="images/IMG-20250816-WA0080.jpg" alt="Bridal Masterpiece 11" class="modal-gallery-image">
+                <img src="images/IMG-20250816-WA0075.jpg" alt="Bridal Masterpiece 12" class="modal-gallery-image">
+                <img src="images/IMG-20250816-WA0074.jpg" alt="Bridal Masterpiece 13" class="modal-gallery-image">
+                <img src="images/IMG-20250816-WA0069.jpg" alt="Bridal Masterpiece 14" class="modal-gallery-image">
+                <img src="images/IMG-20250816-WA0060.jpg" alt="Bridal Masterpiece 15" class="modal-gallery-image">
+                <img src="images/IMG-20250816-WA0053.jpg" alt="Bridal Masterpiece 16" class="modal-gallery-image">
+                <img src="images/IMG-20250816-WA0037.jpg" alt="Bridal Masterpiece 17" class="modal-gallery-image">
+            </div>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>

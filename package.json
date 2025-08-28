@@ -1,0 +1,31 @@
+{
+  "name": "style-n-smiles-beauty-salon",
+  "version": "1.0.0",
+  "description": "Style N Smiles Beauty Salon - Where Style Meets Beauty",
+  "main": "index.html",
+  "scripts": {
+    "start": "npx serve .",
+    "build": "echo 'Static site - no build required'",
+    "deploy": "echo 'Deploy to Netlify via Git or Netlify CLI'"
+  },
+  "keywords": [
+    "beauty-salon",
+    "makeup",
+    "hair-styling",
+    "bridal-makeup",
+    "spa",
+    "wellness"
+  ],
+  "author": "Style N Smiles",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "your-repository-url-here"
+  },
+  "devDependencies": {
+    "serve": "^14.2.1"
+  },
+  "engines": {
+    "node": ">=18.0.0"
+  }
+}
